@@ -1,0 +1,25 @@
+{
+  "name": "@makepay/squarespace",
+  "version": "0.1.0",
+  "description": "Squarespace payment-link embed and relay for MakePay checkout.",
+  "license": "MIT",
+  "type": "module",
+  "main": "server/relay.js",
+  "scripts": {
+    "start": "node server/relay.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "squarespace",
+    "payments",
+    "checkout",
+    "webhooks",
+    "embed"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+
